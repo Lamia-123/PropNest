@@ -7,7 +7,7 @@ A property marketplace, rental-management workspace and legal-services platform 
 1. Install **Node.js 22.13 or newer** (the current LTS from [nodejs.org](https://nodejs.org) works).
 2. Download this project: **Code → Download ZIP** on GitHub and unzip it, or
    ```bash
-   git clone https://github.com/nadim-srabon/PropNest.git
+   git clone https://github.com/Lamia-123/PropNest.git
    cd PropNest
    ```
 3. Start it — no `npm install` needed:
