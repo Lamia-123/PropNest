@@ -1,0 +1,16 @@
+# One-click deploy on Render (free plan): New + > Blueprint > select this repo.
+# Note: the free plan's disk is temporary. The demo database is recreated
+# (with demo data) whenever the service restarts or sleeps.
+services:
+  - type: web
+    name: propnest
+    runtime: node
+    plan: free
+    buildCommand: npm install --omit=optional
+    startCommand: npm start
+    healthCheckPath: /api/meta
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: PROPNEST_AI
+        value: "off"

@@ -1,0 +1,6 @@
+node_modules/
+data/
+.env
+# Course documents (not needed to run the site)
+*.pdf
+*.xlsx
